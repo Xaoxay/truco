@@ -295,9 +295,9 @@ function App({ saved, warning }: { saved: State; warning: boolean }) {
           <>
             <div className="mesa-heading">
               <span>{
-                state.design === "primavera" ? "Aromas de jacarandá"
-                : state.design === "verano" ? "Sol de enero y mar"
-                : state.design === "otono" ? "Hojas de lenga y viento"
+                state.design === "primavera" ? "Obelisco, Rosedal y jacarandás"
+                : state.design === "verano" ? "Cataratas del Iguazú · Tierra colorada"
+                : state.design === "otono" ? "Fitz Roy, cóndor y lengas"
                 : state.design === "invierno" ? "Nieve en la cordillera"
                 : "Entre mates y cantos"
               }</span>
@@ -576,9 +576,9 @@ function App({ saved, warning }: { saved: State; warning: boolean }) {
               <div className="design-options">
                 {([
                   ["fileteado", "Fileteado · Original", "Cuero, madera y detalles dorados"],
-                  ["primavera", "Primavera · Jacarandás", "Cielo porteño, flores violetas y brotes de septiembre"],
-                  ["verano", "Verano · Costa y Sol", "Arena dorada, olas atlánticas y sol de enero"],
-                  ["otono", "Otoño · Patagonia", "Bosques cobrizos, ocres andinos y hojas doradas"],
+                  ["primavera", "Primavera · Buenos Aires en flor", "Obelisco, Rosedal de Palermo y jacarandás"],
+                  ["verano", "Verano · Cataratas del Iguazú", "Selva misionera, tucán, arcoíris y tierra colorada"],
+                  ["otono", "Otoño · Patagonia", "Cerro Fitz Roy, cóndor andino y bosques de lengas"],
                   ["invierno", "Invierno · Cordillera", "Picos nevados, azul glaciar y aire patagónico"],
                   ["sakura", "Sakura", "Flores de cerezo, rosa y delicadeza"],
                   ["retro", "Retro · Arcade", "Máquina recreativa, botones y monedas pixeladas"],

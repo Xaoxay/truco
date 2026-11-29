@@ -1,4 +1,4 @@
-/* Cuatro estaciones de Argentina: texturas orgánicas, luz direccional y relieve táctil. */
+/* Cuatro estaciones de Argentina: paisajes y materiales icónicos argentinos. */
 
 /* === ESTILOS BASE COMPARTIDOS DE ESTACIONES === */
 :is([data-design="primavera"],[data-design="verano"],[data-design="otono"],[data-design="invierno"]) .tally-shadow {
@@ -39,61 +39,67 @@
   color: var(--text);
 }
 
-/* === PRIMAVERA · JACARANDÁS === */
+/* === PRIMAVERA · BUENOS AIRES EN FLOR (OBELISCO, ROSEDAL Y JACARANDÁS) === */
 :root[data-design="primavera"] {
-  --bg: #f4effb; --surface: #fcfaff; --text: #2a1c42; --muted: #685387;
-  --line: #c7b4e3; --soft: #eae0f9; --nav: #f4effb; --leather: #dfd0f5;
-  --green: #643da3; --poncho: #b43e72; --team-ink: #b43e72;
-  --header-text: #271a3d; --header-muted: #4b3570; --silver: #271a3d;
-  --button-bg: #643da3; --button-text: #ffffff; --ghost: #68538740;
-  --match: #643da3; --guard-ink: #fcfaff;
+  --bg: #eff4fb; --surface: #fcfaff; --text: #251a3e; --muted: #5d527d;
+  --line: #b9b2db; --soft: #e3e5f8; --nav: #eff4fb; --leather: #d5e6f7;
+  --green: #5b379e; --poncho: #b8336a; --team-ink: #b8336a;
+  --header-text: #1f1b38; --header-muted: #393263; --silver: #1f1b38;
+  --button-bg: #5b379e; --button-text: #ffffff; --ghost: #5d527d40;
+  --match: #5b379e; --guard-ink: #fcfaff;
 }
 :root[data-design="primavera"][data-theme="dark"] {
-  --bg: #171124; --surface: #221a35; --text: #f3ecff; --muted: #c2b0de;
-  --line: #5b4780; --soft: #2e2347; --nav: #171124; --leather: #120d1e;
-  --green: #b794f4; --poncho: #f294bd; --team-ink: #f294bd;
-  --header-text: #f6f0ff; --header-muted: #dacaf7; --silver: #f6f0ff;
-  --button-bg: #a982f0; --button-text: #171124; --ghost: #c2b0de40;
-  --match: #b794f4; --guard-ink: #221a35;
+  --bg: #141224; --surface: #1f1c36; --text: #f3efff; --muted: #beb5e3;
+  --line: #544b82; --soft: #292447; --nav: #141224; --leather: #100d1e;
+  --green: #b594f7; --poncho: #f28eb8; --team-ink: #f28eb8;
+  --header-text: #f6f2ff; --header-muted: #d4caf7; --silver: #f6f2ff;
+  --button-bg: #a480ef; --button-text: #141224; --ghost: #beb5e340;
+  --match: #b594f7; --guard-ink: #1f1c36;
 }
 [data-design="primavera"] .shell {
   background:
-    radial-gradient(ellipse at 18% 0%, #d8c7f755, transparent 58%),
-    radial-gradient(ellipse at 85% 95%, #f5cfe144, transparent 55%),
+    radial-gradient(ellipse at 20% 0%, #c8e3fc66, transparent 58%),
+    radial-gradient(ellipse at 85% 95%, #dfd0f855, transparent 55%),
     repeating-linear-gradient(135deg, #ffffff18 0 1px, transparent 1px 11px),
     var(--bg);
 }
 [data-design="primavera"] .board-mode .header {
-  background-image: linear-gradient(180deg, #f3ecfcdd, #ffffff1a 68%, #2e1d4a18), url('../public/themes/primavera-argentina.svg');
+  background-image: linear-gradient(180deg, #dfeefcdd, #ffffff18 65%, #271b451a), url('../public/themes/primavera-argentina.svg');
   border-color: var(--line);
 }
 [data-design="primavera"][data-theme="dark"] .board-mode .header {
-  background-image: linear-gradient(180deg, #171124d9, #17112466), url('../public/themes/primavera-argentina.svg');
+  background-image: linear-gradient(180deg, #141224d9, #14122466), url('../public/themes/primavera-argentina.svg');
 }
 [data-design="primavera"] .mesa-heading {
-  margin: 5px 8px; border-radius: 99px; border: 1px solid var(--line);
-  background: linear-gradient(180deg, color-mix(in srgb, var(--surface) 94%, transparent), color-mix(in srgb, var(--soft) 85%, transparent));
-  box-shadow: inset 0 1px 0 #ffffff77, 0 2px 6px #4b2d8014;
-  color: var(--green); font: italic 600 14px Georgia, serif;
+  margin: 5px 8px; border-radius: 99px; border: 1.5px solid #8a79c4;
+  background: linear-gradient(180deg, #272047, #3a2d6b);
+  box-shadow: inset 0 0 0 2px #f6f1ff44, 0 2px 6px #2a1d5424;
+  color: #fff6e8; font: italic 600 13px Georgia, serif; letter-spacing: .3px;
 }
 [data-design="primavera"] .board-mode .team {
-  border-radius: 22px 10px 22px 10px;
+  border-radius: 20px 8px 20px 8px;
   border: 1px solid var(--line);
   background:
-    radial-gradient(circle at top left, #e9d8ff40, transparent 55%),
+    radial-gradient(circle at top left, #e4d4ff44, transparent 55%),
     linear-gradient(175deg, color-mix(in srgb, var(--surface) 97%, #fff), color-mix(in srgb, var(--soft) 35%, var(--surface)));
-  box-shadow: inset 0 1px 0 #ffffff88, inset 0 0 0 3px color-mix(in srgb, var(--soft) 45%, transparent), 0 6px 16px #4e318018;
+  box-shadow: inset 0 1px 0 #ffffff99, inset 0 0 0 3px color-mix(in srgb, var(--soft) 50%, transparent), 0 6px 16px #3a2d6b18;
+  position: relative;
 }
+[data-design="primavera"] .board-mode .team::before {
+  content: ""; position: absolute; top: 6px; left: 7px; width: 28px; height: 28px; pointer-events: none; opacity: .55;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 28'%3E%3Cpath d='M3 24Q4 7 24 4M7 16Q13 10 17 14Q12 19 7 16' fill='none' stroke='%236c45a8' stroke-width='1.5' stroke-linecap='round'/%3E%3Ccircle cx='18' cy='8' r='2.5' fill='%23b58cf2'/%3E%3C/svg%3E") center / contain no-repeat;
+}
+[data-design="primavera"] .board-mode .team-1::before { left: auto; right: 7px; transform: scaleX(-1); }
 [data-design="primavera"][data-theme="dark"] .board-mode .team {
   background:
     radial-gradient(circle at top left, #7f57c222, transparent 55%),
-    linear-gradient(175deg, #271e3d, #1c152e);
-  box-shadow: inset 0 1px 0 #ffffff14, inset 0 0 0 3px #42316344, 0 6px 18px #00000045;
+    linear-gradient(175deg, #25203f, #1a162e);
+  box-shadow: inset 0 1px 0 #ffffff14, inset 0 0 0 3px #42356b44, 0 6px 18px #00000045;
 }
-[data-design="primavera"] .board-mode .team-1 { border-radius: 10px 22px 10px 22px; }
+[data-design="primavera"] .board-mode .team-1 { border-radius: 8px 20px 8px 20px; }
 [data-design="primavera"] .board-mode .score {
   color: var(--green);
-  text-shadow: 0 1px 0 #ffffffaa, 1px 3px 6px #57338e24;
+  text-shadow: 0 1px 0 #ffffffaa, 1px 3px 6px #4d2c8724;
 }
 [data-design="primavera"] .board-mode .team-1 .score {
   color: var(--poncho);
@@ -105,70 +111,78 @@
 }
 [data-design="primavera"] .board-mode .main-controls button { border-radius: 14px; }
 .tally-primavera .jacaranda-stem { fill: none; stroke-width: 2.3; stroke-linecap: round; opacity: .9; }
+.tally-primavera .jacaranda-leaf { fill: #5e9458; opacity: .82; }
 .tally-primavera .jacaranda-bell { stroke: #4b2784; stroke-width: .7; }
 .tally-primavera .jacaranda-throat { fill: none; stroke: #f7ecff; stroke-width: .7; opacity: .6; }
 .tally-primavera .jacaranda-core { fill: #ffea94; stroke: #c28e27; stroke-width: .35; }
 [data-theme="dark"] .tally-primavera .jacaranda-bell { stroke: #eadbff; }
-.swatch-primavera { --sample: #643da3; --sample-paper: #f4effb; --sample-accent: #b43e72; }
+[data-theme="dark"] .tally-primavera .jacaranda-leaf { fill: #7bbd73; }
+.swatch-primavera { --sample: #5b379e; --sample-paper: #eff4fb; --sample-accent: #b8336a; }
 
-/* === VERANO · COSTA Y SOL === */
+/* === VERANO · CATARATAS DEL IGUAZÚ Y SELVA MISIONERA === */
 :root[data-design="verano"] {
-  --bg: #faf1dc; --surface: #fffdf5; --text: #103549; --muted: #456878;
-  --line: #d4bd89; --soft: #f2e3bf; --nav: #faf1dc; --leather: #f1dfae;
-  --green: #0c7883; --poncho: #cc5232; --team-ink: #cc5232;
-  --header-text: #103549; --header-muted: #184b66; --silver: #103549;
-  --button-bg: #0c7883; --button-text: #ffffff; --ghost: #45687840;
-  --match: #0c7883; --guard-ink: #fffdf5;
+  --bg: #f4f3e4; --surface: #fcfcf4; --text: #14362a; --muted: #4b6a58;
+  --line: #9abfa5; --soft: #dfeee2; --nav: #f4f3e4; --leather: #cde8de;
+  --green: #0d7a6e; --poncho: #b84828; --team-ink: #b84828;
+  --header-text: #103326; --header-muted: #1b5441; --silver: #103326;
+  --button-bg: #0d7a6e; --button-text: #ffffff; --ghost: #4b6a5840;
+  --match: #0d7a6e; --guard-ink: #fcfcf4;
 }
 :root[data-design="verano"][data-theme="dark"] {
-  --bg: #0b1e2b; --surface: #122c3d; --text: #f5f1e4; --muted: #a6cbd6;
-  --line: #346078; --soft: #183a50; --nav: #0b1e2b; --leather: #081721;
-  --green: #4ed3de; --poncho: #ff8c69; --team-ink: #ff8c69;
-  --header-text: #f5f1e4; --header-muted: #bce6f2; --silver: #f5f1e4;
-  --button-bg: #40c9d5; --button-text: #0b1e2b; --ghost: #a6cbd640;
-  --match: #4ed3de; --guard-ink: #122c3d;
+  --bg: #0c1f1a; --surface: #132d25; --text: #eef7f0; --muted: #a1cab7;
+  --line: #336350; --soft: #1a3b31; --nav: #0c1f1a; --leather: #091713;
+  --green: #45d1bd; --poncho: #f0835c; --team-ink: #f0835c;
+  --header-text: #eef7f0; --header-muted: #b6e3d0; --silver: #eef7f0;
+  --button-bg: #3bc4b0; --button-text: #0c1f1a; --ghost: #a1cab740;
+  --match: #45d1bd; --guard-ink: #132d25;
 }
 [data-design="verano"] .shell {
   background:
-    radial-gradient(ellipse at 50% 0%, #ffe69b55, transparent 58%),
-    radial-gradient(ellipse at 100% 100%, #9ee7ee2e, transparent 55%),
-    repeating-linear-gradient(0deg, #c29e530a 0 1px, transparent 1px 4px),
+    radial-gradient(ellipse at 50% 0%, #c8f3ec66, transparent 58%),
+    radial-gradient(ellipse at 100% 100%, #e8bfa638, transparent 55%),
+    repeating-linear-gradient(0deg, #1b6b4a08 0 1px, transparent 1px 6px),
     var(--bg);
 }
 [data-design="verano"] .board-mode .header {
-  background-image: linear-gradient(180deg, #f8e8c3dd, transparent 68%, #0b3a4a22), url('../public/themes/verano-argentina.svg');
+  background-image: linear-gradient(180deg, #dcf4eedd, transparent 66%, #3d1d1122), url('../public/themes/verano-argentina.svg');
   border-color: var(--line);
 }
 [data-design="verano"][data-theme="dark"] .board-mode .header {
-  background-image: linear-gradient(180deg, #0b1e2bd9, #0b1e2b66), url('../public/themes/verano-argentina.svg');
+  background-image: linear-gradient(180deg, #0c1f1ad9, #0c1f1a66), url('../public/themes/verano-argentina.svg');
 }
 [data-design="verano"] .mesa-heading {
-  margin: 5px 8px; border: 1px solid var(--line); border-radius: 10px;
-  background: linear-gradient(180deg, color-mix(in srgb, var(--surface) 95%, transparent), color-mix(in srgb, var(--soft) 80%, transparent));
-  box-shadow: inset 0 1px 0 #ffffff88, 0 2px 6px #10455718;
-  color: var(--green); font: 700 12px system-ui, sans-serif; letter-spacing: 1.3px; text-transform: uppercase;
+  margin: 5px 8px; border: 1.5px solid #964126; border-radius: 10px;
+  background: linear-gradient(180deg, #87361e, #6b2814);
+  box-shadow: inset 0 1px 0 #ffd1ad44, 0 2px 6px #4a1d0f28;
+  color: #fff6e0; font: 700 11px system-ui, sans-serif; letter-spacing: 1.1px; text-transform: uppercase;
 }
 [data-design="verano"] .board-mode .team {
   border-radius: 16px; border: 1px solid var(--line); border-top: 4px solid var(--green);
   background:
-    radial-gradient(ellipse at top right, #fff1bd45, transparent 60%),
-    linear-gradient(180deg, color-mix(in srgb, var(--surface) 98%, #fff), color-mix(in srgb, var(--soft) 38%, var(--surface)));
-  box-shadow: inset 0 1px 0 #ffffffaa, inset 0 0 0 3px color-mix(in srgb, var(--soft) 45%, transparent), 0 6px 16px #0f475918;
+    radial-gradient(ellipse at top right, #bfece445, transparent 58%),
+    linear-gradient(180deg, color-mix(in srgb, var(--surface) 98%, #fff), color-mix(in srgb, var(--soft) 40%, var(--surface)));
+  box-shadow: inset 0 1px 0 #ffffffaa, inset 0 0 0 3px color-mix(in srgb, var(--soft) 45%, transparent), 0 6px 16px #0c4d3e18;
+  position: relative;
 }
+[data-design="verano"] .board-mode .team::before {
+  content: ""; position: absolute; top: 7px; left: 7px; width: 26px; height: 26px; pointer-events: none; opacity: .55;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 26 26'%3E%3Cpath d='M3 22Q6 6 22 4Q14 14 3 22ZM8 14Q14 11 19 14' fill='%23207552' stroke='%23155238' stroke-width='1'/%3E%3C/svg%3E") center / contain no-repeat;
+}
+[data-design="verano"] .board-mode .team-1::before { left: auto; right: 7px; transform: scaleX(-1); }
 [data-design="verano"][data-theme="dark"] .board-mode .team {
   background:
-    radial-gradient(ellipse at top right, #1e5b7333, transparent 60%),
-    linear-gradient(180deg, #163447, #0f2534);
-  box-shadow: inset 0 1px 0 #ffffff18, inset 0 0 0 3px #25526b44, 0 6px 18px #00000048;
+    radial-gradient(ellipse at top right, #185e5033, transparent 58%),
+    linear-gradient(180deg, #16362d, #0e241e);
+  box-shadow: inset 0 1px 0 #ffffff18, inset 0 0 0 3px #25594a44, 0 6px 18px #00000048;
 }
 [data-design="verano"] .board-mode .team-1 { border-top-color: var(--poncho); }
 [data-design="verano"] .board-mode .score {
   color: var(--green);
-  text-shadow: 0 1px 0 #ffffffcc, 1px 3px 6px #0b5d6624;
+  text-shadow: 0 1px 0 #ffffffcc, 1px 3px 6px #0a574d24;
 }
 [data-design="verano"] .board-mode .team-1 .score {
   color: var(--poncho);
-  text-shadow: 0 1px 0 #ffffffcc, 1px 3px 6px #a83c2024;
+  text-shadow: 0 1px 0 #ffffffcc, 1px 3px 6px #8f321724;
 }
 [data-design="verano"][data-theme="dark"] .board-mode .score,
 [data-design="verano"][data-theme="dark"] .board-mode .team-1 .score {
@@ -183,62 +197,68 @@
 .tally-verano .sun-gloss { fill: none; stroke: #ffffff; stroke-width: 1.4; stroke-linecap: round; opacity: .65; }
 [data-theme="dark"] .tally-verano .sun-ray-main,
 [data-theme="dark"] .tally-verano .sun-disc { stroke: #ffebb3; }
-.swatch-verano { --sample: #0c7883; --sample-paper: #faf1dc; --sample-accent: #cc5232; }
+.swatch-verano { --sample: #0d7a6e; --sample-paper: #f4f3e4; --sample-accent: #b84828; }
 
-/* === OTOÑO · PATAGONIA === */
+/* === OTOÑO · PATAGONIA (FITZ ROY, CÓNDOR Y LENGAS) === */
 :root[data-design="otono"] {
-  --bg: #f5e9d9; --surface: #fff7ec; --text: #381f11; --muted: #76533e;
-  --line: #caa17a; --soft: #ead2b7; --nav: #f5e9d9; --leather: #e8cca9;
-  --green: #b44620; --poncho: #966113; --team-ink: #966113;
-  --header-text: #381f11; --header-muted: #5a341f; --silver: #381f11;
-  --button-bg: #b44620; --button-text: #fff9f0; --ghost: #76533e40;
-  --match: #b44620; --guard-ink: #fff7ec;
+  --bg: #f3e6d6; --surface: #fdf6ea; --text: #361d12; --muted: #704e3b;
+  --line: #c4966e; --soft: #e8ceb3; --nav: #f3e6d6; --leather: #e6c49e;
+  --green: #a8331c; --poncho: #966113; --team-ink: #966113;
+  --header-text: #361d12; --header-muted: #593220; --silver: #361d12;
+  --button-bg: #a8331c; --button-text: #fff9f0; --ghost: #704e3b40;
+  --match: #a8331c; --guard-ink: #fdf6ea;
 }
 :root[data-design="otono"][data-theme="dark"] {
-  --bg: #1e130e; --surface: #2c1d16; --text: #fae8d0; --muted: #d1b293;
-  --line: #6e4e39; --soft: #3a271e; --nav: #1e130e; --leather: #170f0b;
-  --green: #f08354; --poncho: #e8b354; --team-ink: #e8b354;
+  --bg: #1c120e; --surface: #2b1c16; --text: #fae8d0; --muted: #d1b293;
+  --line: #6e4b38; --soft: #38241c; --nav: #1c120e; --leather: #160e0a;
+  --green: #f07b52; --poncho: #e8b354; --team-ink: #e8b354;
   --header-text: #fae8d0; --header-muted: #ecc8a2; --silver: #fae8d0;
-  --button-bg: #eb7e4f; --button-text: #1e130e; --ghost: #d1b29340;
-  --match: #f08354; --guard-ink: #2c1d16;
+  --button-bg: #eb754b; --button-text: #1c120e; --ghost: #d1b29340;
+  --match: #f07b52; --guard-ink: #2b1c16;
 }
 [data-design="otono"] .shell {
   background:
-    radial-gradient(ellipse at 75% 0%, #e5a96b45, transparent 60%),
-    radial-gradient(ellipse at 15% 100%, #b84a241c, transparent 55%),
-    repeating-linear-gradient(90deg, #8b562b08 0 2px, transparent 2px 10px),
+    radial-gradient(ellipse at 70% 0%, #e5a36548, transparent 60%),
+    radial-gradient(ellipse at 15% 100%, #a8331c20, transparent 55%),
+    repeating-linear-gradient(90deg, #8b562b0b 0 2px, transparent 2px 9px),
     var(--bg);
 }
 [data-design="otono"] .board-mode .header {
-  background-image: linear-gradient(180deg, #efd7b8dd, transparent 68%, #361d0f22), url('../public/themes/otono-argentina.svg');
+  background-image: linear-gradient(180deg, #ebd0b0dd, transparent 68%, #2e181024), url('../public/themes/otono-argentina.svg');
   border-color: var(--line);
 }
 [data-design="otono"][data-theme="dark"] .board-mode .header {
-  background-image: linear-gradient(180deg, #1e130ed9, #1e130e66), url('../public/themes/otono-argentina.svg');
+  background-image: linear-gradient(180deg, #1c120ed9, #1c120e66), url('../public/themes/otono-argentina.svg');
 }
 [data-design="otono"] .mesa-heading {
-  margin: 5px 8px; border: 1px solid var(--line); border-radius: 6px;
-  background: linear-gradient(180deg, color-mix(in srgb, var(--surface) 92%, transparent), color-mix(in srgb, var(--soft) 85%, transparent));
-  box-shadow: inset 0 1px 0 #ffffff77, 0 2px 6px #4e281216;
-  color: var(--green); font: italic 600 15px Georgia, serif;
+  margin: 5px 8px; border: 1.5px solid #8a5634; border-radius: 6px;
+  background: linear-gradient(180deg, #523020, #3b2115);
+  box-shadow: inset 0 0 0 2px #d9a46838, 0 2px 6px #381b0c2b;
+  color: #fce8c7; font: italic 600 13px Georgia, serif;
 }
 [data-design="otono"] .board-mode .team {
-  border-radius: 16px 5px 16px 5px; border: 1px solid var(--line);
+  border-radius: 14px 5px 14px 5px; border: 1px solid var(--line);
   background:
-    radial-gradient(ellipse at top left, #f4c69438, transparent 58%),
+    radial-gradient(ellipse at top left, #f0bd8840, transparent 58%),
     linear-gradient(175deg, color-mix(in srgb, var(--surface) 97%, #fff), color-mix(in srgb, var(--soft) 45%, var(--surface)));
   box-shadow: inset 0 1px 0 #ffffff88, inset 0 0 0 3px color-mix(in srgb, var(--soft) 48%, transparent), 0 6px 16px #4a240e1c;
+  position: relative;
 }
+[data-design="otono"] .board-mode .team::before {
+  content: ""; position: absolute; top: 6px; left: 7px; width: 28px; height: 24px; pointer-events: none; opacity: .5;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 24'%3E%3Cpath d='M2 20L9 8L14 14L20 4L26 20Z' fill='%238a4c32' opacity='.5'/%3E%3Cpath d='M7 20Q11 11 17 13Q13 20 7 20Z' fill='%23b53b1c'/%3E%3C/svg%3E") center / contain no-repeat;
+}
+[data-design="otono"] .board-mode .team-1::before { left: auto; right: 7px; transform: scaleX(-1); }
 [data-design="otono"][data-theme="dark"] .board-mode .team {
   background:
-    radial-gradient(ellipse at top left, #8c451f24, transparent 58%),
-    linear-gradient(175deg, #322119, #241711);
-  box-shadow: inset 0 1px 0 #ffffff14, inset 0 0 0 3px #573b2b44, 0 6px 18px #0000004d;
+    radial-gradient(ellipse at top left, #8c3f1f28, transparent 58%),
+    linear-gradient(175deg, #302018, #221510);
+  box-shadow: inset 0 1px 0 #ffffff14, inset 0 0 0 3px #57382944, 0 6px 18px #0000004d;
 }
-[data-design="otono"] .board-mode .team-1 { border-radius: 5px 16px 5px 16px; }
+[data-design="otono"] .board-mode .team-1 { border-radius: 5px 14px 5px 14px; }
 [data-design="otono"] .board-mode .score {
   color: var(--green);
-  text-shadow: 0 1px 0 #fff8eecc, 1px 3px 6px #78270c26;
+  text-shadow: 0 1px 0 #fff8eecc, 1px 3px 6px #78200c26;
 }
 [data-design="otono"] .board-mode .team-1 .score {
   color: var(--poncho);
@@ -252,7 +272,7 @@
 .tally-otono .lenga-leaf { stroke: #4d220d; stroke-width: .75; stroke-linejoin: round; }
 .tally-otono .lenga-vein { fill: none; stroke: #ffe9c4; stroke-width: .75; stroke-linecap: round; opacity: .82; }
 [data-theme="dark"] .tally-otono .lenga-leaf { stroke: #f9dbb8; }
-.swatch-otono { --sample: #b44620; --sample-paper: #f5e9d9; --sample-accent: #d4a62a; }
+.swatch-otono { --sample: #a8331c; --sample-paper: #f3e6d6; --sample-accent: #d4a62a; }
 
 /* === INVIERNO · CORDILLERA === */
 :root[data-design="invierno"] {

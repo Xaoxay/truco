@@ -74,6 +74,7 @@ export const ThemeTally = memo(function ThemeTally({ count, design }: { count: n
         } />
         {design === 'primavera' && <>
           <path className="jacaranda-stem" stroke={`url(#${gid}-twig)`} d="M9 51Q28 24 55 15M29 31L36 45" />
+          <path className="jacaranda-leaf" d="M12 46Q5 36 15 34Q19 41 12 46ZM44 20Q51 10 56 19Q50 25 44 20Z" />
           {[
             { x: 16, y: 42, r: -36 },
             { x: 25, y: 30, r: -20 },
