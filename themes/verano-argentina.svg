@@ -1,68 +1,74 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 300">
 <defs>
-  <linearGradient id="v-sky" x1="0" y1="0" x2="0" y2="1">
-    <stop offset="0" stop-color="#3fa8d8"/>
-    <stop offset=".52" stop-color="#9adff7"/>
-    <stop offset=".85" stop-color="#fbe8bd"/>
-    <stop offset="1" stop-color="#ffdc94"/>
+  <linearGradient id="ig-sky" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#3da7db"/>
+    <stop offset=".55" stop-color="#a5e4f7"/>
+    <stop offset="1" stop-color="#fef2cb"/>
   </linearGradient>
-  <radialGradient id="v-sun" cx=".5" cy=".5" r=".5">
+  <radialGradient id="ig-sun" cx=".5" cy=".5" r=".5">
     <stop offset="0" stop-color="#fffef0"/>
-    <stop offset=".35" stop-color="#ffe578"/>
-    <stop offset=".7" stop-color="#ffb84d" stop-opacity=".45"/>
-    <stop offset="1" stop-color="#ffb84d" stop-opacity="0"/>
+    <stop offset=".4" stop-color="#ffe57a"/>
+    <stop offset=".75" stop-color="#ffb648" stop-opacity=".4"/>
+    <stop offset="1" stop-color="#ffb648" stop-opacity="0"/>
   </radialGradient>
-  <linearGradient id="v-sea" x1="0" y1="0" x2="0" y2="1">
-    <stop offset="0" stop-color="#0b6e8a"/>
-    <stop offset=".45" stop-color="#0f94ab"/>
-    <stop offset="1" stop-color="#17a9b6"/>
+  <linearGradient id="ig-rock" x2="0" y2="1">
+    <stop stop-color="#9e4327"/><stop offset=".6" stop-color="#6e2c18"/><stop offset="1" stop-color="#451c10"/>
   </linearGradient>
-  <linearGradient id="v-sand" x1="0" y1="0" x2="0" y2="1">
-    <stop offset="0" stop-color="#f7dfb0"/>
-    <stop offset=".5" stop-color="#ebc67e"/>
-    <stop offset="1" stop-color="#d2a154"/>
+  <linearGradient id="ig-water" x2="0" y2="1">
+    <stop stop-color="#ffffff"/><stop offset=".35" stop-color="#b9f3fa"/><stop offset="1" stop-color="#1ca2b8"/>
   </linearGradient>
-  <linearGradient id="v-tower" x1="0" y1="0" x2="1" y2="0">
-    <stop offset="0" stop-color="#fff8ea"/>
-    <stop offset=".6" stop-color="#f0e4cc"/>
-    <stop offset="1" stop-color="#bca888"/>
+  <linearGradient id="ig-river" x2="0" y2="1">
+    <stop stop-color="#158ea3"/><stop offset="1" stop-color="#0b5566"/>
   </linearGradient>
-  <linearGradient id="v-red" x1="0" y1="0" x2="1" y2="0">
-    <stop offset="0" stop-color="#e35a3c"/>
-    <stop offset=".65" stop-color="#c44228"/>
-    <stop offset="1" stop-color="#8d2c19"/>
+  <linearGradient id="ig-rainbow" x1="0" y1="1" x2="1" y2="0">
+    <stop offset="0" stop-color="#ff6b4a" stop-opacity=".45"/>
+    <stop offset=".35" stop-color="#ffd94a" stop-opacity=".45"/>
+    <stop offset=".7" stop-color="#5ce08d" stop-opacity=".42"/>
+    <stop offset="1" stop-color="#5ec8ff" stop-opacity=".45"/>
   </linearGradient>
 </defs>
-<rect width="800" height="300" fill="url(#v-sky)"/>
-<circle cx="420" cy="108" r="105" fill="url(#v-sun)"/>
-<circle cx="420" cy="108" r="34" fill="#fff9d6"/>
-<path fill="#ffffff" opacity=".55" d="M510 74Q542 56 580 68Q612 52 646 72Q672 72 678 86H496Q496 74 510 74Z"/>
-<rect y="186" width="800" height="72" fill="url(#v-sea)"/>
-<g fill="#fff1b0" opacity=".45">
-  <ellipse cx="420" cy="196" rx="52" ry="3"/>
-  <ellipse cx="420" cy="207" rx="70" ry="3.5"/>
-  <ellipse cx="420" cy="219" rx="44" ry="3"/>
+<rect width="800" height="300" fill="url(#ig-sky)"/>
+<circle cx="400" cy="88" r="95" fill="url(#ig-sun)"/>
+<circle cx="400" cy="88" r="30" fill="#fffbe0"/>
+<!-- Selva misionera al fondo -->
+<path fill="#1b593c" d="M0 156Q80 124 165 148Q240 120 330 146H470Q560 120 635 148Q720 124 800 154V260H0Z"/>
+<!-- Barranca de tierra colorada misionera -->
+<path fill="url(#ig-rock)" d="M0 154H800V242H0Z"/>
+<path fill="#b84b2c" opacity=".55" d="M120 154H260L252 242H130ZM540 154H680L670 242H550Z"/>
+<!-- Saltos de Cataratas del Iguazú -->
+<g fill="url(#ig-water)">
+  <path d="M150 154H212L218 242H144Z"/><path d="M230 154H296L304 242H224Z"/>
+  <path d="M322 154H478L490 246H310Z"/>
+  <path d="M504 154H570L576 242H496Z"/><path d="M588 154H650L656 242H582Z"/>
 </g>
-<path fill="none" stroke="#dffbff" stroke-width="2.5" stroke-linecap="round" opacity=".75" d="M22 204Q90 197 160 204M210 214Q285 207 355 214M488 205Q575 198 655 205M675 218Q730 212 784 218"/>
-<path fill="#e7f7f7" opacity=".7" d="M0 242Q190 226 390 240T800 234V256H0Z"/>
-<path fill="url(#v-sand)" d="M0 248Q185 228 400 247T800 238V300H0Z"/>
-<path fill="#c28e48" opacity=".4" d="M0 276Q220 264 460 278T800 272V300H0Z"/>
-<path fill="#5d4d42" d="M54 252Q100 226 156 244L172 256H42Z"/>
-<g transform="translate(76 80)">
-  <ellipse cx="40" cy="164" rx="34" ry="6" fill="#593f24" opacity=".3"/>
-  <path d="M20 162L29 36H51L60 162Z" fill="url(#v-tower)" stroke="#1a4054" stroke-width="2"/>
-  <path d="M23 122H57L55 94H25Z" fill="url(#v-red)"/>
-  <path d="M27 66H53L51 42H29Z" fill="url(#v-red)"/>
-  <rect x="24" y="20" width="32" height="18" rx="2" fill="#ffe47a" stroke="#1a4054" stroke-width="2"/>
-  <path d="M31 20V38M40 20V38M49 20V38" stroke="#1a4054" stroke-width="1.3"/>
-  <path d="M19 20L40 4L61 20Z" fill="#163b4f"/>
-  <rect x="22" y="36" width="36" height="4" rx="1.5" fill="#163b4f"/>
+<g stroke="#ffffff" stroke-width="2" opacity=".75">
+  <line x1="176" y1="160" x2="174" y2="236"/><line x1="258" y1="160" x2="260" y2="236"/>
+  <line x1="362" y1="160" x2="358" y2="238"/><line x1="400" y1="158" x2="400" y2="242"/>
+  <line x1="438" y1="160" x2="442" y2="238"/><line x1="534" y1="160" x2="532" y2="236"/>
 </g>
-<g transform="translate(646 174)">
-  <ellipse cx="42" cy="82" rx="38" ry="6" fill="#6f4d20" opacity=".32"/>
-  <path d="M28 12L34 80" stroke="#6c4120" stroke-width="4.5" stroke-linecap="round"/>
-  <path d="M-12 28Q28-6 68 28Q48 22 28 28Q8 22 -12 28Z" fill="#d94e31" stroke="#fff4dc" stroke-width="1.8"/>
-  <path d="M8 26Q28 0 48 26Q36 22 28 26Q20 22 8 26Z" fill="#fff5df"/>
-  <path d="M22 26Q28 6 34 26Z" fill="#d94e31"/>
+<!-- Arcoíris y bruma -->
+<path d="M270 248A135 95 0 0 1 530 248" fill="none" stroke="url(#ig-rainbow)" stroke-width="11" stroke-linecap="round"/>
+<rect y="238" width="800" height="62" fill="url(#ig-river)"/>
+<g fill="#ffffff" opacity=".78">
+  <ellipse cx="182" cy="242" rx="44" ry="10"/><ellipse cx="264" cy="244" rx="46" ry="11"/>
+  <ellipse cx="400" cy="246" rx="108" ry="15"/><ellipse cx="536" cy="244" rx="46" ry="11"/><ellipse cx="618" cy="242" rx="44" ry="10"/>
+</g>
+<!-- Follaje y Tucán misionero en primer plano -->
+<g fill="#124a32">
+  <path d="M0 300V128Q58 144 96 196Q44 218 0 300Z"/>
+  <path d="M800 300V128Q742 144 704 196Q756 218 800 300Z"/>
+</g>
+<g fill="#22754f">
+  <path d="M-8 168Q48 156 96 194Q44 202 -8 168Z"/><path d="M-8 214Q54 192 114 232Q50 246 -8 214Z"/>
+  <path d="M808 168Q752 156 704 194Q756 202 808 168Z"/><path d="M808 214Q746 192 686 232Q750 246 808 214Z"/>
+</g>
+<!-- Tucán Grande sobre rama -->
+<g transform="translate(658 146)">
+  <path d="M-18 54Q24 44 68 58" fill="none" stroke="#4d2c1c" stroke-width="6" stroke-linecap="round"/>
+  <ellipse cx="14" cy="30" rx="13" ry="22" fill="#181b24"/>
+  <path d="M6 16Q16 14 22 26Q14 34 6 26Z" fill="#fff099"/>
+  <circle cx="11" cy="18" r="2.2" fill="#3bb8e6"/>
+  <path d="M4 13Q-22 10 -32 24Q-14 28 4 23Z" fill="#ff9e24" stroke="#c94b14" stroke-width="1"/>
+  <path d="M-24 18Q-30 21 -32 24L-24 25Z" fill="#181b24"/>
 </g>
 </svg>

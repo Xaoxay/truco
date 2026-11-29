@@ -1,81 +1,91 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 300">
 <defs>
-  <linearGradient id="p-sky" x1="0" y1="0" x2="0" y2="1">
-    <stop offset="0" stop-color="#8ec7f0"/>
-    <stop offset=".52" stop-color="#cde9fb"/>
-    <stop offset="1" stop-color="#fbeee8"/>
+  <linearGradient id="bsas-sky" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#69b5eb"/>
+    <stop offset=".55" stop-color="#bfe4fb"/>
+    <stop offset="1" stop-color="#fdece4"/>
   </linearGradient>
-  <radialGradient id="p-sun" cx=".5" cy=".42" r=".42">
-    <stop offset="0" stop-color="#fffce0" stop-opacity=".95"/>
-    <stop offset=".35" stop-color="#ffe7a8" stop-opacity=".45"/>
-    <stop offset="1" stop-color="#ffe7a8" stop-opacity="0"/>
+  <radialGradient id="bsas-sun" cx=".5" cy=".4" r=".42">
+    <stop offset="0" stop-color="#fffce6"/>
+    <stop offset=".45" stop-color="#ffe8a8" stop-opacity=".5"/>
+    <stop offset="1" stop-color="#ffe8a8" stop-opacity="0"/>
   </radialGradient>
-  <linearGradient id="p-hill1" x2="0" y2="1"><stop stop-color="#a8c796"/><stop offset="1" stop-color="#769b69"/></linearGradient>
-  <linearGradient id="p-hill2" x2="0" y2="1"><stop stop-color="#89b174"/><stop offset="1" stop-color="#4e7448"/></linearGradient>
-  <linearGradient id="p-bark" x1="0" y1="0" x2="1" y2="0">
-    <stop stop-color="#3c2924"/><stop offset=".45" stop-color="#6e4f44"/><stop offset="1" stop-color="#4a332b"/>
+  <linearGradient id="obelisco-lit" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#fffdf8"/><stop offset=".68" stop-color="#e8e2d8"/><stop offset=".69" stop-color="#b8b0a8"/><stop offset="1" stop-color="#9e968e"/>
   </linearGradient>
-  <radialGradient id="p-canopy-a" cx=".38" cy=".3" r=".7">
-    <stop stop-color="#d5b8ff"/><stop offset=".45" stop-color="#9e72e3"/><stop offset="1" stop-color="#5d3699"/>
+  <linearGradient id="lake-pal" x2="0" y2="1">
+    <stop stop-color="#79bad6"/><stop offset="1" stop-color="#457f9e"/>
+  </linearGradient>
+  <radialGradient id="jac-a" cx=".36" cy=".3" r=".72">
+    <stop stop-color="#dfc7ff"/><stop offset=".45" stop-color="#9263db"/><stop offset="1" stop-color="#532b91"/>
   </radialGradient>
-  <radialGradient id="p-canopy-b" cx=".35" cy=".28" r=".72">
-    <stop stop-color="#f2c4e8"/><stop offset=".5" stop-color="#b986ec"/><stop offset="1" stop-color="#6b41a8"/>
+  <radialGradient id="jac-b" cx=".35" cy=".28" r=".7">
+    <stop stop-color="#f2c4e8"/><stop offset=".5" stop-color="#aa73e6"/><stop offset="1" stop-color="#6336a3"/>
   </radialGradient>
-  <g id="p-bell">
-    <path d="M0 0C-7-3-10-12-4-16Q0-13 4-16C10-12 7-3 0 0Z" fill="url(#p-canopy-a)" stroke="#532d8f" stroke-width=".7"/>
-    <path d="M-3-4Q0-9 3-4" fill="none" stroke="#efe2ff" stroke-width=".8" opacity=".7"/>
-    <circle cx="0" cy="-3" r="1.4" fill="#ffeb99"/>
-  </g>
+  <linearGradient id="bark-p" x1="0" y1="0" x2="1" y2="0">
+    <stop stop-color="#3a2721"/><stop offset=".5" stop-color="#6a4b3f"/><stop offset="1" stop-color="#483129"/>
+  </linearGradient>
 </defs>
-<rect width="800" height="300" fill="url(#p-sky)"/>
-<circle cx="430" cy="112" r="170" fill="url(#p-sun)"/>
-<g fill="#ffffff" opacity=".65">
-  <path d="M160 72Q188 52 222 64Q250 48 280 68Q302 68 308 82H148Q146 72 160 72Z"/>
-  <path d="M486 58Q514 40 546 52Q578 38 606 58Q628 58 634 72H472Q472 58 486 58Z"/>
+<rect width="800" height="300" fill="url(#bsas-sky)"/>
+<circle cx="480" cy="108" r="150" fill="url(#bsas-sun)"/>
+<!-- Silueta porteña al fondo -->
+<g fill="#a3bad1" opacity=".55">
+  <rect x="210" y="168" width="44" height="72"/><rect x="260" y="150" width="38" height="90"/>
+  <path d="M304 240V164Q322 142 340 164V240Z"/>
+  <rect x="462" y="158" width="42" height="82"/><rect x="510" y="140" width="52" height="100"/>
+  <path d="M568 240V162L588 140L608 162V240Z"/>
 </g>
-<path fill="#c8d8be" opacity=".75" d="M0 228Q170 198 355 222T800 205V300H0Z"/>
-<path fill="url(#p-hill1)" d="M0 245Q205 215 415 240T800 228V300H0Z"/>
-<path fill="url(#p-hill2)" d="M0 266Q260 244 510 262T800 254V300H0Z"/>
-<g opacity=".35" fill="#4f6c47">
-  <rect x="290" y="218" width="220" height="6" rx="2"/>
-  <rect x="315" y="224" width="6" height="16"/><rect x="355" y="224" width="6" height="16"/><rect x="395" y="224" width="6" height="16"/><rect x="435" y="224" width="6" height="16"/><rect x="475" y="224" width="6" height="16"/>
+<!-- Obelisco de Buenos Aires -->
+<g transform="translate(384 36)">
+  <polygon points="10,186 13,22 25,22 28,186" fill="url(#obelisco-lit)" stroke="#7a7269" stroke-width="1"/>
+  <polygon points="13,22 19,2 25,22" fill="#fffdf8" stroke="#7a7269" stroke-width="1"/>
+  <polygon points="19,2 25,22 19,22" fill="#b4aca4"/>
+  <rect x="16" y="34" width="2" height="4" fill="#5e5750"/><rect x="20" y="34" width="2" height="4" fill="#5e5750"/>
 </g>
-<g fill="none" stroke="url(#p-bark)" stroke-linecap="round">
-  <path stroke-width="24" d="M36 302Q54 216 38 128"/>
-  <path stroke-width="12" d="M44 198Q114 142 188 118M40 166Q16 114 8 62M98 158Q136 106 168 68"/>
-  <path stroke-width="24" d="M764 302Q748 214 762 126"/>
-  <path stroke-width="12" d="M756 196Q688 140 612 116M760 162Q784 112 792 58M700 156Q662 104 632 66"/>
+<!-- Lago y Puente del Rosedal de Palermo -->
+<path fill="#7aa66a" d="M0 226Q220 202 420 220T800 212V300H0Z"/>
+<rect y="232" width="800" height="68" fill="url(#lake-pal)"/>
+<path fill="#5d8c52" d="M0 264Q210 246 420 268T800 258V300H0Z"/>
+<g transform="translate(230 198)">
+  <path d="M0 44Q170 4 340 44L340 54Q170 14 0 54Z" fill="#fffaf2" stroke="#b9b0a2" stroke-width="1.5"/>
+  <path d="M12 38Q170 0 328 38" fill="none" stroke="#c8bfb0" stroke-width="1.5"/>
+  <g stroke="#d5cbbd" stroke-width="2">
+    <line x1="40" y1="26" x2="40" y2="42"/><line x1="85" y1="16" x2="85" y2="33"/>
+    <line x1="130" y1="10" x2="130" y2="27"/><line x1="170" y1="8" x2="170" y2="25"/>
+    <line x1="210" y1="10" x2="210" y2="27"/><line x1="255" y1="16" x2="255" y2="33"/>
+    <line x1="300" y1="26" x2="300" y2="42"/>
+  </g>
+</g>
+<!-- Farol porteño -->
+<g transform="translate(205 162)">
+  <rect x="4" y="22" width="4" height="80" fill="#2b333d"/>
+  <polygon points="0,22 12,22 10,8 2,8" fill="#fff0b0" stroke="#2b333d" stroke-width="1.6"/>
+  <path d="M-2 8L6 1L14 8Z" fill="#2b333d"/>
+</g>
+<!-- Jacarandás en primer plano -->
+<g fill="none" stroke="url(#bark-p)" stroke-linecap="round">
+  <path stroke-width="22" d="M36 302Q56 212 36 120"/>
+  <path stroke-width="11" d="M44 196Q118 136 196 112M38 160Q16 110 8 58M98 152Q138 100 172 62"/>
+  <path stroke-width="22" d="M764 302Q744 212 762 120"/>
+  <path stroke-width="11" d="M756 194Q684 136 608 112M760 158Q782 108 790 56M700 150Q660 98 628 60"/>
 </g>
 <g opacity=".95">
-  <circle cx="38" cy="96" r="56" fill="url(#p-canopy-a)"/>
-  <circle cx="108" cy="108" r="48" fill="url(#p-canopy-b)"/>
-  <circle cx="164" cy="120" r="36" fill="url(#p-canopy-a)"/>
-  <circle cx="72" cy="54" r="46" fill="url(#p-canopy-b)"/>
-  <circle cx="140" cy="72" r="34" fill="url(#p-canopy-a)"/>
-  <circle cx="762" cy="94" r="56" fill="url(#p-canopy-a)"/>
-  <circle cx="692" cy="106" r="48" fill="url(#p-canopy-b)"/>
-  <circle cx="636" cy="118" r="36" fill="url(#p-canopy-a)"/>
-  <circle cx="728" cy="52" r="46" fill="url(#p-canopy-b)"/>
-  <circle cx="660" cy="70" r="34" fill="url(#p-canopy-a)"/>
+  <circle cx="38" cy="92" r="56" fill="url(#jac-a)"/>
+  <circle cx="110" cy="104" r="46" fill="url(#jac-b)"/>
+  <circle cx="168" cy="118" r="35" fill="url(#jac-a)"/>
+  <circle cx="74" cy="52" r="46" fill="url(#jac-b)"/>
+  <circle cx="142" cy="70" r="32" fill="url(#jac-a)"/>
+  <circle cx="762" cy="90" r="56" fill="url(#jac-a)"/>
+  <circle cx="690" cy="104" r="46" fill="url(#jac-b)"/>
+  <circle cx="632" cy="118" r="35" fill="url(#jac-a)"/>
+  <circle cx="726" cy="50" r="46" fill="url(#jac-b)"/>
+  <circle cx="658" cy="68" r="32" fill="url(#jac-a)"/>
 </g>
-<g>
-  <use href="#p-bell" transform="translate(26 78) rotate(-18)"/>
-  <use href="#p-bell" transform="translate(76 62) rotate(12)"/>
-  <use href="#p-bell" transform="translate(122 92) rotate(24)"/>
-  <use href="#p-bell" transform="translate(166 112) rotate(35)"/>
-  <use href="#p-bell" transform="translate(56 122) rotate(-25)"/>
-  <use href="#p-bell" transform="translate(772 78) rotate(18)"/>
-  <use href="#p-bell" transform="translate(724 60) rotate(-12)"/>
-  <use href="#p-bell" transform="translate(678 90) rotate(-24)"/>
-  <use href="#p-bell" transform="translate(634 112) rotate(-35)"/>
-  <use href="#p-bell" transform="translate(744 120) rotate(25)"/>
-</g>
-<g fill="#b48af2" opacity=".78">
-  <ellipse cx="242" cy="104" rx="6" ry="2.8" transform="rotate(24 242 104)"/>
-  <ellipse cx="298" cy="158" rx="5.5" ry="2.5" transform="rotate(-18 298 158)"/>
-  <ellipse cx="512" cy="144" rx="6" ry="2.8" transform="rotate(15 512 144)"/>
-  <ellipse cx="566" cy="96" rx="5.5" ry="2.5" transform="rotate(-26 566 96)"/>
-  <ellipse cx="386" cy="274" rx="6" ry="2.5" transform="rotate(8 386 274)"/>
-  <ellipse cx="212" cy="282" rx="5" ry="2" transform="rotate(-12 212 282)"/>
+<g fill="#b58cf2" opacity=".82">
+  <ellipse cx="250" cy="98" rx="6" ry="2.6" transform="rotate(24 250 98)"/>
+  <ellipse cx="312" cy="148" rx="5.5" ry="2.4" transform="rotate(-18 312 148)"/>
+  <ellipse cx="502" cy="142" rx="6" ry="2.6" transform="rotate(15 502 142)"/>
+  <ellipse cx="556" cy="92" rx="5.5" ry="2.4" transform="rotate(-26 556 92)"/>
+  <ellipse cx="426" cy="272" rx="6" ry="2.4" transform="rotate(8 426 272)"/>
 </g>
 </svg>
