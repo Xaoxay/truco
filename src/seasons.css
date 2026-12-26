@@ -1,45 +1,32 @@
-/* Cuatro estaciones de Argentina: paisajes fotográficos reales, materiales translúcidos y relieve táctil. */
+/* Cuatro estaciones de Argentina: paisajes y materiales icónicos argentinos. */
 
 /* === ESTILOS BASE COMPARTIDOS DE ESTACIONES === */
 :is([data-design="primavera"],[data-design="verano"],[data-design="otono"],[data-design="invierno"]) .tally-shadow {
-  fill: #00000038;
+  fill: #00000030;
   stroke: none;
 }
 :is([data-design="primavera"],[data-design="verano"],[data-design="otono"],[data-design="invierno"]) .board-mode .header {
-  background-size: cover;
-  background-position: center 46%;
-  box-shadow: inset 0 1px 0 #ffffff4d, inset 0 -22px 30px #00000044, 0 6px 18px #00000033;
+  box-shadow: inset 0 1px 0 #ffffff80, inset 0 -18px 26px #00000018, 0 4px 14px #00000018;
 }
 :is([data-design="primavera"],[data-design="verano"],[data-design="otono"],[data-design="invierno"]) .brand-title {
-  color: #fffaf2;
-  text-shadow: 0 2px 6px #000000b3, 0 1px 2px #000000e6;
+  text-shadow: 0 1px 2px #ffffffaa, 0 2px 6px #00000022;
 }
-:is([data-design="primavera"],[data-design="verano"],[data-design="otono"],[data-design="invierno"]) .header .icon-button {
-  color: #fffaf2;
-  border-color: #ffffff80;
-  background: color-mix(in srgb, var(--leather) 68%, transparent);
-  -webkit-backdrop-filter: blur(8px);
-  backdrop-filter: blur(8px);
-  box-shadow: 0 2px 8px #00000044;
-}
-:is([data-design="primavera"],[data-design="verano"],[data-design="otono"],[data-design="invierno"]) .board-mode .team {
-  -webkit-backdrop-filter: blur(11px);
-  backdrop-filter: blur(11px);
-  position: relative;
+:is([data-design="primavera"],[data-design="verano"],[data-design="otono"],[data-design="invierno"])[data-theme="dark"] .brand-title {
+  text-shadow: 0 2px 6px #00000088;
 }
 :is([data-design="primavera"],[data-design="verano"],[data-design="otono"],[data-design="invierno"]) .board-mode .team-name button {
   border: 1px solid color-mix(in srgb, var(--line) 85%, transparent);
   border-radius: 9px;
   padding: 5px 8px;
-  background: linear-gradient(180deg, color-mix(in srgb, var(--surface) 95%, #fff 5%), color-mix(in srgb, var(--soft) 55%, var(--surface)));
-  box-shadow: inset 0 1px 0 #ffffff77, 0 2px 6px #00000018;
+  background: linear-gradient(180deg, color-mix(in srgb, var(--surface) 92%, #fff 8%), color-mix(in srgb, var(--soft) 55%, var(--surface)));
+  box-shadow: inset 0 1px 0 #ffffff66, 0 2px 5px #00000014;
 }
 :is([data-design="primavera"],[data-design="verano"],[data-design="otono"],[data-design="invierno"])[data-theme="dark"] .board-mode .team-name button {
   background: linear-gradient(180deg, color-mix(in srgb, var(--surface) 88%, #fff 12%), var(--surface));
-  box-shadow: inset 0 1px 0 #ffffff1a, 0 3px 6px #00000044;
+  box-shadow: inset 0 1px 0 #ffffff18, 0 3px 6px #00000040;
 }
 :is([data-design="primavera"],[data-design="verano"],[data-design="otono"],[data-design="invierno"]) .board-mode .main-controls button {
-  box-shadow: inset 0 1px 0 #ffffff66, inset 0 -2px 0 #00000028, 0 3px 8px #00000026;
+  box-shadow: inset 0 1px 0 #ffffff55, inset 0 -2px 0 #00000024, 0 3px 6px #0000001e;
 }
 :is([data-design="primavera"],[data-design="verano"],[data-design="otono"],[data-design="invierno"]) .board-mode .main-controls .add {
   background: linear-gradient(170deg, color-mix(in srgb, var(--button-bg) 82%, #fff 18%), var(--button-bg));
@@ -51,108 +38,95 @@
   background: linear-gradient(180deg, var(--surface), var(--soft));
   color: var(--text);
 }
-:is([data-design="primavera"],[data-design="verano"],[data-design="otono"],[data-design="invierno"]) .board-mode .saved {
-  align-self: center;
-  width: fit-content;
-  margin: 8px auto 6px;
-  padding: 5px 14px;
-  border-radius: 99px;
-  background: color-mix(in srgb, var(--surface) 88%, transparent);
-  color: var(--text);
-  border: 1px solid color-mix(in srgb, var(--line) 75%, transparent);
-  -webkit-backdrop-filter: blur(8px);
-  backdrop-filter: blur(8px);
-  box-shadow: 0 2px 8px #00000022;
-}
-:is([data-design="primavera"],[data-design="verano"],[data-design="otono"],[data-design="invierno"]) .board-mode .actions .primary-button {
-  box-shadow: inset 0 1px 0 #ffffff44, 0 4px 12px #00000033;
-}
 
 /* === PRIMAVERA · BUENOS AIRES EN FLOR (OBELISCO, ROSEDAL Y JACARANDÁS) === */
 :root[data-design="primavera"] {
-  --bg: #eff4fb; --surface: #fcfaff; --text: #24193d; --muted: #5a4e7a;
-  --line: #b9b2db; --soft: #e3e5f8; --nav: #eff4fb; --leather: #281e47;
-  --green: #59359c; --poncho: #b8336a; --team-ink: #b8336a;
-  --header-text: #fffaf2; --header-muted: #e6dcff; --silver: #fffaf2;
-  --button-bg: #59359c; --button-text: #ffffff; --ghost: #5a4e7a40;
-  --match: #59359c; --guard-ink: #fcfaff;
+  --bg: #eff4fb; --surface: #fcfaff; --text: #251a3e; --muted: #5d527d;
+  --line: #b9b2db; --soft: #e3e5f8; --nav: #eff4fb; --leather: #d5e6f7;
+  --green: #5b379e; --poncho: #b8336a; --team-ink: #b8336a;
+  --header-text: #1f1b38; --header-muted: #393263; --silver: #1f1b38;
+  --button-bg: #5b379e; --button-text: #ffffff; --ghost: #5d527d40;
+  --match: #5b379e; --guard-ink: #fcfaff;
 }
 :root[data-design="primavera"][data-theme="dark"] {
   --bg: #141224; --surface: #1f1c36; --text: #f3efff; --muted: #beb5e3;
-  --line: #544b82; --soft: #292447; --nav: #141224; --leather: #120f21;
+  --line: #544b82; --soft: #292447; --nav: #141224; --leather: #100d1e;
   --green: #b594f7; --poncho: #f28eb8; --team-ink: #f28eb8;
   --header-text: #f6f2ff; --header-muted: #d4caf7; --silver: #f6f2ff;
   --button-bg: #a480ef; --button-text: #141224; --ghost: #beb5e340;
   --match: #b594f7; --guard-ink: #1f1c36;
 }
-[data-design="primavera"] .board-mode.shell {
+[data-design="primavera"] .shell {
   background:
-    linear-gradient(180deg, #1b143330 0%, #eae5f7b8 42%, #e6ecf8dc 100%),
-    url('../public/themes/primavera-argentina.webp') center / cover no-repeat;
-}
-[data-design="primavera"][data-theme="dark"] .board-mode.shell {
-  background:
-    linear-gradient(180deg, #0e0c1ca6 0%, #141126d9 52%, #110e20eb 100%),
-    url('../public/themes/primavera-argentina.webp') center / cover no-repeat;
+    radial-gradient(ellipse at 20% 0%, #c8e3fc66, transparent 58%),
+    radial-gradient(ellipse at 85% 95%, #dfd0f855, transparent 55%),
+    repeating-linear-gradient(135deg, #ffffff18 0 1px, transparent 1px 11px),
+    var(--bg);
 }
 [data-design="primavera"] .board-mode .header {
-  background-image: linear-gradient(180deg, #17122999 0%, #1712291a 58%, #17122955 100%), url('../public/themes/primavera-argentina.webp');
-  background-position: center 48%;
-  border-color: #9e90d4;
+  background-image: linear-gradient(180deg, #dfeefcdd, #ffffff18 65%, #271b451a), url('../public/themes/primavera-argentina.svg');
+  border-color: var(--line);
 }
 [data-design="primavera"][data-theme="dark"] .board-mode .header {
-  background-image: linear-gradient(180deg, #0e0b1cb8 0%, #0e0b1c40 60%, #0e0b1c88 100%), url('../public/themes/primavera-argentina.webp');
+  background-image: linear-gradient(180deg, #141224d9, #14122466), url('../public/themes/primavera-argentina.svg');
 }
 [data-design="primavera"] .mesa-heading {
-  width: fit-content; align-self: center; margin: 6px 10px; padding: 5px 18px; min-height: 32px;
-  border-radius: 99px; border: 1.5px solid #9e8dd9;
-  background: linear-gradient(180deg, #272047eb, #3a2d6beb);
-  -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px);
-  box-shadow: inset 0 0 0 2px #f6f1ff33, 0 3px 10px #1f164038;
+  margin: 5px 8px; border-radius: 99px; border: 1.5px solid #8a79c4;
+  background: linear-gradient(180deg, #272047, #3a2d6b);
+  box-shadow: inset 0 0 0 2px #f6f1ff44, 0 2px 6px #2a1d5424;
   color: #fff6e8; font: italic 600 13px Georgia, serif; letter-spacing: .3px;
 }
 [data-design="primavera"] .board-mode .team {
   border-radius: 20px 8px 20px 8px;
-  border: 1px solid #c9bfe8;
-  background: linear-gradient(175deg, rgba(252, 250, 255, 0.9), rgba(235, 233, 250, 0.88));
-  box-shadow: inset 0 1px 0 #ffffffcc, inset 0 0 0 3px rgba(227, 229, 248, 0.5), 0 8px 22px #261b4d2b;
+  border: 1px solid var(--line);
+  background:
+    radial-gradient(circle at top left, #e4d4ff44, transparent 55%),
+    linear-gradient(175deg, color-mix(in srgb, var(--surface) 97%, #fff), color-mix(in srgb, var(--soft) 35%, var(--surface)));
+  box-shadow: inset 0 1px 0 #ffffff99, inset 0 0 0 3px color-mix(in srgb, var(--soft) 50%, transparent), 0 6px 16px #3a2d6b18;
+  position: relative;
 }
+[data-design="primavera"] .board-mode .team::before {
+  content: ""; position: absolute; top: 6px; left: 7px; width: 28px; height: 28px; pointer-events: none; opacity: .55;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 28'%3E%3Cpath d='M3 24Q4 7 24 4M7 16Q13 10 17 14Q12 19 7 16' fill='none' stroke='%236c45a8' stroke-width='1.5' stroke-linecap='round'/%3E%3Ccircle cx='18' cy='8' r='2.5' fill='%23b58cf2'/%3E%3C/svg%3E") center / contain no-repeat;
+}
+[data-design="primavera"] .board-mode .team-1::before { left: auto; right: 7px; transform: scaleX(-1); }
 [data-design="primavera"][data-theme="dark"] .board-mode .team {
-  border-color: #5b508a;
-  background: linear-gradient(175deg, rgba(35, 30, 62, 0.88), rgba(22, 18, 42, 0.9));
-  box-shadow: inset 0 1px 0 #ffffff1a, inset 0 0 0 3px #42356b44, 0 8px 24px #00000060;
+  background:
+    radial-gradient(circle at top left, #7f57c222, transparent 55%),
+    linear-gradient(175deg, #25203f, #1a162e);
+  box-shadow: inset 0 1px 0 #ffffff14, inset 0 0 0 3px #42356b44, 0 6px 18px #00000045;
 }
 [data-design="primavera"] .board-mode .team-1 { border-radius: 8px 20px 8px 20px; }
 [data-design="primavera"] .board-mode .score {
   color: var(--green);
-  text-shadow: 0 1px 0 #ffffffcc, 1px 3px 6px #4d2c8724;
+  text-shadow: 0 1px 0 #ffffffaa, 1px 3px 6px #4d2c8724;
 }
 [data-design="primavera"] .board-mode .team-1 .score {
   color: var(--poncho);
-  text-shadow: 0 1px 0 #ffffffcc, 1px 3px 6px #9e2d6024;
+  text-shadow: 0 1px 0 #ffffffaa, 1px 3px 6px #9e2d6024;
 }
 [data-design="primavera"][data-theme="dark"] .board-mode .score,
 [data-design="primavera"][data-theme="dark"] .board-mode .team-1 .score {
-  text-shadow: 0 2px 8px #00000077;
+  text-shadow: 0 2px 8px #00000066;
 }
 [data-design="primavera"] .board-mode .main-controls button { border-radius: 14px; }
 .tally-primavera .jacaranda-stem { fill: none; stroke-width: 2.3; stroke-linecap: round; opacity: .9; }
-.tally-primavera .jacaranda-leaf { fill: #5e9458; opacity: .88; }
+.tally-primavera .jacaranda-leaf { fill: #5e9458; opacity: .82; }
 .tally-primavera .jacaranda-bell { stroke: #4b2784; stroke-width: .7; }
 .tally-primavera .jacaranda-throat { fill: none; stroke: #f7ecff; stroke-width: .7; opacity: .6; }
 .tally-primavera .jacaranda-core { fill: #ffea94; stroke: #c28e27; stroke-width: .35; }
 [data-theme="dark"] .tally-primavera .jacaranda-bell { stroke: #eadbff; }
 [data-theme="dark"] .tally-primavera .jacaranda-leaf { fill: #7bbd73; }
-.swatch-primavera { --sample: #59359c; --sample-paper: #eff4fb; --sample-accent: #b8336a; }
+.swatch-primavera { --sample: #5b379e; --sample-paper: #eff4fb; --sample-accent: #b8336a; }
 
 /* === VERANO · CATARATAS DEL IGUAZÚ Y SELVA MISIONERA === */
 :root[data-design="verano"] {
-  --bg: #f3f3e6; --surface: #fcfcf5; --text: #133528; --muted: #456552;
-  --line: #9abfa5; --soft: #dfeee2; --nav: #f3f3e6; --leather: #123629;
+  --bg: #f4f3e4; --surface: #fcfcf4; --text: #14362a; --muted: #4b6a58;
+  --line: #9abfa5; --soft: #dfeee2; --nav: #f4f3e4; --leather: #cde8de;
   --green: #0d7a6e; --poncho: #b84828; --team-ink: #b84828;
-  --header-text: #fffaf2; --header-muted: #d6f5e8; --silver: #fffaf2;
-  --button-bg: #0d7a6e; --button-text: #ffffff; --ghost: #45655240;
-  --match: #0d7a6e; --guard-ink: #fcfcf5;
+  --header-text: #103326; --header-muted: #1b5441; --silver: #103326;
+  --button-bg: #0d7a6e; --button-text: #ffffff; --ghost: #4b6a5840;
+  --match: #0d7a6e; --guard-ink: #fcfcf4;
 }
 :root[data-design="verano"][data-theme="dark"] {
   --bg: #0c1f1a; --surface: #132d25; --text: #eef7f0; --muted: #a1cab7;
@@ -162,41 +136,44 @@
   --button-bg: #3bc4b0; --button-text: #0c1f1a; --ghost: #a1cab740;
   --match: #45d1bd; --guard-ink: #132d25;
 }
-[data-design="verano"] .board-mode.shell {
+[data-design="verano"] .shell {
   background:
-    linear-gradient(180deg, #0b241d2e 0%, #e4efe6ba 44%, #eef0e2dd 100%),
-    url('../public/themes/verano-argentina.webp') center / cover no-repeat;
-}
-[data-design="verano"][data-theme="dark"] .board-mode.shell {
-  background:
-    linear-gradient(180deg, #081712a8 0%, #0b1e18db 52%, #081612ed 100%),
-    url('../public/themes/verano-argentina.webp') center / cover no-repeat;
+    radial-gradient(ellipse at 50% 0%, #c8f3ec66, transparent 58%),
+    radial-gradient(ellipse at 100% 100%, #e8bfa638, transparent 55%),
+    repeating-linear-gradient(0deg, #1b6b4a08 0 1px, transparent 1px 6px),
+    var(--bg);
 }
 [data-design="verano"] .board-mode .header {
-  background-image: linear-gradient(180deg, #0c261e99 0%, #0c261e1a 58%, #0c261e55 100%), url('../public/themes/verano-argentina.webp');
-  background-position: center 42%;
-  border-color: #77ab8d;
+  background-image: linear-gradient(180deg, #dcf4eedd, transparent 66%, #3d1d1122), url('../public/themes/verano-argentina.svg');
+  border-color: var(--line);
 }
 [data-design="verano"][data-theme="dark"] .board-mode .header {
-  background-image: linear-gradient(180deg, #081712b8 0%, #08171240 60%, #08171288 100%), url('../public/themes/verano-argentina.webp');
+  background-image: linear-gradient(180deg, #0c1f1ad9, #0c1f1a66), url('../public/themes/verano-argentina.svg');
 }
 [data-design="verano"] .mesa-heading {
-  width: fit-content; align-self: center; margin: 6px 10px; padding: 5px 18px; min-height: 32px;
-  border: 1.5px solid #a8492a; border-radius: 10px;
-  background: linear-gradient(180deg, #87361eeb, #6b2814eb);
-  -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px);
-  box-shadow: inset 0 1px 0 #ffd1ad44, 0 3px 10px #38150b38;
-  color: #fff6e0; font: 700 11px system-ui, sans-serif; letter-spacing: 1px; text-transform: uppercase;
+  margin: 5px 8px; border: 1.5px solid #964126; border-radius: 10px;
+  background: linear-gradient(180deg, #87361e, #6b2814);
+  box-shadow: inset 0 1px 0 #ffd1ad44, 0 2px 6px #4a1d0f28;
+  color: #fff6e0; font: 700 11px system-ui, sans-serif; letter-spacing: 1.1px; text-transform: uppercase;
 }
 [data-design="verano"] .board-mode .team {
-  border-radius: 16px; border: 1px solid #9ec2aa; border-top: 4px solid var(--green);
-  background: linear-gradient(180deg, rgba(252, 252, 245, 0.9), rgba(226, 241, 230, 0.88));
-  box-shadow: inset 0 1px 0 #ffffffcc, inset 0 0 0 3px rgba(223, 238, 226, 0.5), 0 8px 22px #0b3d2f2b;
+  border-radius: 16px; border: 1px solid var(--line); border-top: 4px solid var(--green);
+  background:
+    radial-gradient(ellipse at top right, #bfece445, transparent 58%),
+    linear-gradient(180deg, color-mix(in srgb, var(--surface) 98%, #fff), color-mix(in srgb, var(--soft) 40%, var(--surface)));
+  box-shadow: inset 0 1px 0 #ffffffaa, inset 0 0 0 3px color-mix(in srgb, var(--soft) 45%, transparent), 0 6px 16px #0c4d3e18;
+  position: relative;
 }
+[data-design="verano"] .board-mode .team::before {
+  content: ""; position: absolute; top: 7px; left: 7px; width: 26px; height: 26px; pointer-events: none; opacity: .55;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 26 26'%3E%3Cpath d='M3 22Q6 6 22 4Q14 14 3 22ZM8 14Q14 11 19 14' fill='%23207552' stroke='%23155238' stroke-width='1'/%3E%3C/svg%3E") center / contain no-repeat;
+}
+[data-design="verano"] .board-mode .team-1::before { left: auto; right: 7px; transform: scaleX(-1); }
 [data-design="verano"][data-theme="dark"] .board-mode .team {
-  border-color: #366955;
-  background: linear-gradient(180deg, rgba(20, 49, 41, 0.88), rgba(13, 33, 27, 0.9));
-  box-shadow: inset 0 1px 0 #ffffff1a, inset 0 0 0 3px #25594a44, 0 8px 24px #00000060;
+  background:
+    radial-gradient(ellipse at top right, #185e5033, transparent 58%),
+    linear-gradient(180deg, #16362d, #0e241e);
+  box-shadow: inset 0 1px 0 #ffffff18, inset 0 0 0 3px #25594a44, 0 6px 18px #00000048;
 }
 [data-design="verano"] .board-mode .team-1 { border-top-color: var(--poncho); }
 [data-design="verano"] .board-mode .score {
@@ -209,7 +186,7 @@
 }
 [data-design="verano"][data-theme="dark"] .board-mode .score,
 [data-design="verano"][data-theme="dark"] .board-mode .team-1 .score {
-  text-shadow: 0 2px 8px #00000077;
+  text-shadow: 0 2px 8px #00000066;
 }
 [data-design="verano"] .board-mode .main-controls button { border-radius: 12px; }
 .tally-verano .sun-ray-main { stroke: #9e5612; stroke-width: .7; stroke-linejoin: round; }
@@ -220,14 +197,14 @@
 .tally-verano .sun-gloss { fill: none; stroke: #ffffff; stroke-width: 1.4; stroke-linecap: round; opacity: .65; }
 [data-theme="dark"] .tally-verano .sun-ray-main,
 [data-theme="dark"] .tally-verano .sun-disc { stroke: #ffebb3; }
-.swatch-verano { --sample: #0d7a6e; --sample-paper: #f3f3e6; --sample-accent: #b84828; }
+.swatch-verano { --sample: #0d7a6e; --sample-paper: #f4f3e4; --sample-accent: #b84828; }
 
 /* === OTOÑO · PATAGONIA (FITZ ROY, CÓNDOR Y LENGAS) === */
 :root[data-design="otono"] {
   --bg: #f3e6d6; --surface: #fdf6ea; --text: #361d12; --muted: #704e3b;
-  --line: #c4966e; --soft: #e8ceb3; --nav: #f3e6d6; --leather: #3b2016;
+  --line: #c4966e; --soft: #e8ceb3; --nav: #f3e6d6; --leather: #e6c49e;
   --green: #a8331c; --poncho: #966113; --team-ink: #966113;
-  --header-text: #fff8ee; --header-muted: #f5dbc0; --silver: #fff8ee;
+  --header-text: #361d12; --header-muted: #593220; --silver: #361d12;
   --button-bg: #a8331c; --button-text: #fff9f0; --ghost: #704e3b40;
   --match: #a8331c; --guard-ink: #fdf6ea;
 }
@@ -239,41 +216,44 @@
   --button-bg: #eb754b; --button-text: #1c120e; --ghost: #d1b29340;
   --match: #f07b52; --guard-ink: #2b1c16;
 }
-[data-design="otono"] .board-mode.shell {
+[data-design="otono"] .shell {
   background:
-    linear-gradient(180deg, #2b17102e 0%, #efdecbb8 44%, #f2e2cfde 100%),
-    url('../public/themes/otono-argentina.webp') center / cover no-repeat;
-}
-[data-design="otono"][data-theme="dark"] .board-mode.shell {
-  background:
-    linear-gradient(180deg, #160d09a8 0%, #1c120ddb 52%, #140c09ed 100%),
-    url('../public/themes/otono-argentina.webp') center / cover no-repeat;
+    radial-gradient(ellipse at 70% 0%, #e5a36548, transparent 60%),
+    radial-gradient(ellipse at 15% 100%, #a8331c20, transparent 55%),
+    repeating-linear-gradient(90deg, #8b562b0b 0 2px, transparent 2px 9px),
+    var(--bg);
 }
 [data-design="otono"] .board-mode .header {
-  background-image: linear-gradient(180deg, #26140d99 0%, #26140d1a 58%, #26140d55 100%), url('../public/themes/otono-argentina.webp');
-  background-position: center 40%;
-  border-color: #b88a64;
+  background-image: linear-gradient(180deg, #ebd0b0dd, transparent 68%, #2e181024), url('../public/themes/otono-argentina.svg');
+  border-color: var(--line);
 }
 [data-design="otono"][data-theme="dark"] .board-mode .header {
-  background-image: linear-gradient(180deg, #160d09b8 0%, #160d0940 60%, #160d0988 100%), url('../public/themes/otono-argentina.webp');
+  background-image: linear-gradient(180deg, #1c120ed9, #1c120e66), url('../public/themes/otono-argentina.svg');
 }
 [data-design="otono"] .mesa-heading {
-  width: fit-content; align-self: center; margin: 6px 10px; padding: 5px 18px; min-height: 32px;
-  border: 1.5px solid #9c623c; border-radius: 6px;
-  background: linear-gradient(180deg, #523020eb, #3b2115eb);
-  -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px);
-  box-shadow: inset 0 0 0 2px #d9a46838, 0 3px 10px #381b0c3b;
+  margin: 5px 8px; border: 1.5px solid #8a5634; border-radius: 6px;
+  background: linear-gradient(180deg, #523020, #3b2115);
+  box-shadow: inset 0 0 0 2px #d9a46838, 0 2px 6px #381b0c2b;
   color: #fce8c7; font: italic 600 13px Georgia, serif;
 }
 [data-design="otono"] .board-mode .team {
-  border-radius: 14px 5px 14px 5px; border: 1px solid #cca078;
-  background: linear-gradient(175deg, rgba(253, 246, 234, 0.9), rgba(235, 211, 185, 0.88));
-  box-shadow: inset 0 1px 0 #ffffffaa, inset 0 0 0 3px rgba(232, 206, 179, 0.5), 0 8px 22px #3b1c0c2e;
+  border-radius: 14px 5px 14px 5px; border: 1px solid var(--line);
+  background:
+    radial-gradient(ellipse at top left, #f0bd8840, transparent 58%),
+    linear-gradient(175deg, color-mix(in srgb, var(--surface) 97%, #fff), color-mix(in srgb, var(--soft) 45%, var(--surface)));
+  box-shadow: inset 0 1px 0 #ffffff88, inset 0 0 0 3px color-mix(in srgb, var(--soft) 48%, transparent), 0 6px 16px #4a240e1c;
+  position: relative;
 }
+[data-design="otono"] .board-mode .team::before {
+  content: ""; position: absolute; top: 6px; left: 7px; width: 28px; height: 24px; pointer-events: none; opacity: .5;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 24'%3E%3Cpath d='M2 20L9 8L14 14L20 4L26 20Z' fill='%238a4c32' opacity='.5'/%3E%3Cpath d='M7 20Q11 11 17 13Q13 20 7 20Z' fill='%23b53b1c'/%3E%3C/svg%3E") center / contain no-repeat;
+}
+[data-design="otono"] .board-mode .team-1::before { left: auto; right: 7px; transform: scaleX(-1); }
 [data-design="otono"][data-theme="dark"] .board-mode .team {
-  border-color: #6e4b38;
-  background: linear-gradient(175deg, rgba(48, 32, 24, 0.88), rgba(31, 20, 15, 0.9));
-  box-shadow: inset 0 1px 0 #ffffff18, inset 0 0 0 3px #57382944, 0 8px 24px #00000060;
+  background:
+    radial-gradient(ellipse at top left, #8c3f1f28, transparent 58%),
+    linear-gradient(175deg, #302018, #221510);
+  box-shadow: inset 0 1px 0 #ffffff14, inset 0 0 0 3px #57382944, 0 6px 18px #0000004d;
 }
 [data-design="otono"] .board-mode .team-1 { border-radius: 5px 14px 5px 14px; }
 [data-design="otono"] .board-mode .score {
@@ -286,7 +266,7 @@
 }
 [data-design="otono"][data-theme="dark"] .board-mode .score,
 [data-design="otono"][data-theme="dark"] .board-mode .team-1 .score {
-  text-shadow: 0 2px 8px #00000077;
+  text-shadow: 0 2px 8px #00000066;
 }
 [data-design="otono"] .board-mode .main-controls button { border-radius: 8px; }
 .tally-otono .lenga-leaf { stroke: #4d220d; stroke-width: .75; stroke-linejoin: round; }
@@ -294,12 +274,12 @@
 [data-theme="dark"] .tally-otono .lenga-leaf { stroke: #f9dbb8; }
 .swatch-otono { --sample: #a8331c; --sample-paper: #f3e6d6; --sample-accent: #d4a62a; }
 
-/* === INVIERNO · CORDILLERA (GLACIAR PERITO MORENO) === */
+/* === INVIERNO · CORDILLERA === */
 :root[data-design="invierno"] {
   --bg: #ebf4fc; --surface: #fbfdff; --text: #142a3f; --muted: #4b6882;
-  --line: #a8c3da; --soft: #d8e8f6; --nav: #ebf4fc; --leather: #152d44;
+  --line: #a8c3da; --soft: #d8e8f6; --nav: #ebf4fc; --leather: #cfe3f5;
   --green: #1b6193; --poncho: #783e63; --team-ink: #783e63;
-  --header-text: #f5fbff; --header-muted: #cce7fa; --silver: #f5fbff;
+  --header-text: #142a3f; --header-muted: #274a69; --silver: #142a3f;
   --button-bg: #1b6193; --button-text: #ffffff; --ghost: #4b688240;
   --match: #1b6193; --guard-ink: #fbfdff;
 }
@@ -311,41 +291,44 @@
   --button-bg: #6ac0ed; --button-text: #0b1723; --ghost: #9ec0db40;
   --match: #74c7f2; --guard-ink: #122436;
 }
-[data-design="invierno"] .board-mode.shell {
+[data-design="invierno"] .shell {
   background:
-    linear-gradient(180deg, #0d21362c 0%, #dfeefab8 44%, #e5f1fbde 100%),
-    url('../public/themes/invierno-argentina.webp') center / cover no-repeat;
-}
-[data-design="invierno"][data-theme="dark"] .board-mode.shell {
-  background:
-    linear-gradient(180deg, #07111ca8 0%, #0b1723db 52%, #07111aed 100%),
-    url('../public/themes/invierno-argentina.webp') center / cover no-repeat;
+    radial-gradient(ellipse at 50% 0%, #bce0fa55, transparent 60%),
+    radial-gradient(ellipse at 10% 95%, #d9ecfa44, transparent 50%),
+    repeating-linear-gradient(120deg, #ffffff22 0 1px, transparent 1px 12px),
+    var(--bg);
 }
 [data-design="invierno"] .board-mode .header {
-  background-image: linear-gradient(180deg, #0d223699 0%, #0d22361a 58%, #0d223655 100%), url('../public/themes/invierno-argentina.webp');
-  background-position: center 45%;
-  border-color: #88b5d9;
+  background-image: linear-gradient(180deg, #d7e9f8dd, transparent 70%, #15344f22), url('../public/themes/invierno-argentina.svg');
+  border-color: var(--line);
 }
 [data-design="invierno"][data-theme="dark"] .board-mode .header {
-  background-image: linear-gradient(180deg, #07111cb8 0%, #07111c40 60%, #07111c88 100%), url('../public/themes/invierno-argentina.webp');
+  background-image: linear-gradient(180deg, #0b1723d9, #0b172366), url('../public/themes/invierno-argentina.svg');
 }
 [data-design="invierno"] .mesa-heading {
-  width: fit-content; align-self: center; margin: 6px 10px; padding: 5px 18px; min-height: 32px;
-  border: 1.5px solid #6b9ec7; border-radius: 9px;
-  background: linear-gradient(180deg, #173552eb, #0f263deb);
-  -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px);
-  box-shadow: inset 0 1px 0 #ffffff33, 0 3px 10px #0b1c2e38;
-  color: #eaf5ff; font: 600 13px Georgia, serif; letter-spacing: .5px;
+  margin: 5px 8px; border: 1px solid var(--line); border-radius: 9px;
+  background: linear-gradient(180deg, color-mix(in srgb, var(--surface) 95%, transparent), color-mix(in srgb, var(--soft) 82%, transparent));
+  box-shadow: inset 0 1px 0 #ffffff99, 0 2px 6px #15344f16;
+  color: var(--green); font: 600 13px Georgia, serif; letter-spacing: .6px;
 }
 [data-design="invierno"] .board-mode .team {
-  border-radius: 12px; border: 1px solid #aac7df;
-  background: linear-gradient(180deg, rgba(251, 253, 255, 0.9), rgba(220, 236, 249, 0.88));
-  box-shadow: inset 0 1px 0 #ffffffdd, inset 0 0 0 3px rgba(216, 232, 246, 0.55), 0 8px 22px #102b452b;
+  border-radius: 12px; border: 1px solid var(--line);
+  background:
+    radial-gradient(ellipse at top, #ffffffcc, transparent 55%),
+    linear-gradient(180deg, color-mix(in srgb, var(--surface) 98%, #fff), color-mix(in srgb, var(--soft) 45%, var(--surface)));
+  box-shadow: inset 0 1px 0 #ffffffcc, inset 0 0 0 3px color-mix(in srgb, var(--soft) 55%, transparent), 0 6px 16px #15344f18;
+  position: relative;
 }
+[data-design="invierno"] .board-mode .team::before {
+  content: ""; position: absolute; top: 6px; left: 7px; width: 26px; height: 26px; pointer-events: none; opacity: .5;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 26 26'%3E%3Cpath d='M13 2V24M2 13H24M5 5L21 21M21 5L5 21' stroke='%232873a6' stroke-width='1.4' stroke-linecap='round'/%3E%3Ccircle cx='13' cy='13' r='2.5' fill='%23bce3fa' stroke='%231b6193' stroke-width='1'/%3E%3C/svg%3E") center / contain no-repeat;
+}
+[data-design="invierno"] .board-mode .team-1::before { left: auto; right: 7px; }
 [data-design="invierno"][data-theme="dark"] .board-mode .team {
-  border-color: #3b5b78;
-  background: linear-gradient(180deg, rgba(22, 43, 64, 0.88), rgba(13, 28, 43, 0.9));
-  box-shadow: inset 0 1px 0 #ffffff1a, inset 0 0 0 3px #28496644, 0 8px 24px #00000060;
+  background:
+    radial-gradient(ellipse at top, #35679124, transparent 55%),
+    linear-gradient(180deg, #162b40, #0f1f2f);
+  box-shadow: inset 0 1px 0 #ffffff18, inset 0 0 0 3px #28496644, 0 6px 18px #0000004d;
 }
 [data-design="invierno"] .board-mode .score {
   color: var(--green);
@@ -357,7 +340,7 @@
 }
 [data-design="invierno"][data-theme="dark"] .board-mode .score,
 [data-design="invierno"][data-theme="dark"] .board-mode .team-1 .score {
-  text-shadow: 0 2px 8px #00000077;
+  text-shadow: 0 2px 8px #00000066;
 }
 [data-design="invierno"] .board-mode .main-controls button { border-radius: 10px; }
 .tally-invierno .ice-arm,

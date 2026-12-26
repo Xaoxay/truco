@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 300">
+<defs>
+  <linearGradient id="bsas-sky" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#69b5eb"/>
+    <stop offset=".55" stop-color="#bfe4fb"/>
+    <stop offset="1" stop-color="#fdece4"/>
+  </linearGradient>
+  <radialGradient id="bsas-sun" cx=".5" cy=".4" r=".42">
+    <stop offset="0" stop-color="#fffce6"/>
+    <stop offset=".45" stop-color="#ffe8a8" stop-opacity=".5"/>
+    <stop offset="1" stop-color="#ffe8a8" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="obelisco-lit" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#fffdf8"/><stop offset=".68" stop-color="#e8e2d8"/><stop offset=".69" stop-color="#b8b0a8"/><stop offset="1" stop-color="#9e968e"/>
+  </linearGradient>
+  <linearGradient id="lake-pal" x2="0" y2="1">
+    <stop stop-color="#79bad6"/><stop offset="1" stop-color="#457f9e"/>
+  </linearGradient>
+  <radialGradient id="jac-a" cx=".36" cy=".3" r=".72">
+    <stop stop-color="#dfc7ff"/><stop offset=".45" stop-color="#9263db"/><stop offset="1" stop-color="#532b91"/>
+  </radialGradient>
+  <radialGradient id="jac-b" cx=".35" cy=".28" r=".7">
+    <stop stop-color="#f2c4e8"/><stop offset=".5" stop-color="#aa73e6"/><stop offset="1" stop-color="#6336a3"/>
+  </radialGradient>
+  <linearGradient id="bark-p" x1="0" y1="0" x2="1" y2="0">
+    <stop stop-color="#3a2721"/><stop offset=".5" stop-color="#6a4b3f"/><stop offset="1" stop-color="#483129"/>
+  </linearGradient>
+</defs>
+<rect width="800" height="300" fill="url(#bsas-sky)"/>
+<circle cx="480" cy="108" r="150" fill="url(#bsas-sun)"/>
+<!-- Silueta porteña al fondo -->
+<g fill="#a3bad1" opacity=".55">
+  <rect x="210" y="168" width="44" height="72"/><rect x="260" y="150" width="38" height="90"/>
+  <path d="M304 240V164Q322 142 340 164V240Z"/>
+  <rect x="462" y="158" width="42" height="82"/><rect x="510" y="140" width="52" height="100"/>
+  <path d="M568 240V162L588 140L608 162V240Z"/>
+</g>
+<!-- Obelisco de Buenos Aires -->
+<g transform="translate(384 36)">
+  <polygon points="10,186 13,22 25,22 28,186" fill="url(#obelisco-lit)" stroke="#7a7269" stroke-width="1"/>
+  <polygon points="13,22 19,2 25,22" fill="#fffdf8" stroke="#7a7269" stroke-width="1"/>
+  <polygon points="19,2 25,22 19,22" fill="#b4aca4"/>
+  <rect x="16" y="34" width="2" height="4" fill="#5e5750"/><rect x="20" y="34" width="2" height="4" fill="#5e5750"/>
+</g>
+<!-- Lago y Puente del Rosedal de Palermo -->
+<path fill="#7aa66a" d="M0 226Q220 202 420 220T800 212V300H0Z"/>
+<rect y="232" width="800" height="68" fill="url(#lake-pal)"/>
+<path fill="#5d8c52" d="M0 264Q210 246 420 268T800 258V300H0Z"/>
+<g transform="translate(230 198)">
+  <path d="M0 44Q170 4 340 44L340 54Q170 14 0 54Z" fill="#fffaf2" stroke="#b9b0a2" stroke-width="1.5"/>
+  <path d="M12 38Q170 0 328 38" fill="none" stroke="#c8bfb0" stroke-width="1.5"/>
+  <g stroke="#d5cbbd" stroke-width="2">
+    <line x1="40" y1="26" x2="40" y2="42"/><line x1="85" y1="16" x2="85" y2="33"/>
+    <line x1="130" y1="10" x2="130" y2="27"/><line x1="170" y1="8" x2="170" y2="25"/>
+    <line x1="210" y1="10" x2="210" y2="27"/><line x1="255" y1="16" x2="255" y2="33"/>
+    <line x1="300" y1="26" x2="300" y2="42"/>
+  </g>
+</g>
+<!-- Farol porteño -->
+<g transform="translate(205 162)">
+  <rect x="4" y="22" width="4" height="80" fill="#2b333d"/>
+  <polygon points="0,22 12,22 10,8 2,8" fill="#fff0b0" stroke="#2b333d" stroke-width="1.6"/>
+  <path d="M-2 8L6 1L14 8Z" fill="#2b333d"/>
+</g>
+<!-- Jacarandás en primer plano -->
+<g fill="none" stroke="url(#bark-p)" stroke-linecap="round">
+  <path stroke-width="22" d="M36 302Q56 212 36 120"/>
+  <path stroke-width="11" d="M44 196Q118 136 196 112M38 160Q16 110 8 58M98 152Q138 100 172 62"/>
+  <path stroke-width="22" d="M764 302Q744 212 762 120"/>
+  <path stroke-width="11" d="M756 194Q684 136 608 112M760 158Q782 108 790 56M700 150Q660 98 628 60"/>
+</g>
+<g opacity=".95">
+  <circle cx="38" cy="92" r="56" fill="url(#jac-a)"/>
+  <circle cx="110" cy="104" r="46" fill="url(#jac-b)"/>
+  <circle cx="168" cy="118" r="35" fill="url(#jac-a)"/>
+  <circle cx="74" cy="52" r="46" fill="url(#jac-b)"/>
+  <circle cx="142" cy="70" r="32" fill="url(#jac-a)"/>
+  <circle cx="762" cy="90" r="56" fill="url(#jac-a)"/>
+  <circle cx="690" cy="104" r="46" fill="url(#jac-b)"/>
+  <circle cx="632" cy="118" r="35" fill="url(#jac-a)"/>
+  <circle cx="726" cy="50" r="46" fill="url(#jac-b)"/>
+  <circle cx="658" cy="68" r="32" fill="url(#jac-a)"/>
+</g>
+<g fill="#b58cf2" opacity=".82">
+  <ellipse cx="250" cy="98" rx="6" ry="2.6" transform="rotate(24 250 98)"/>
+  <ellipse cx="312" cy="148" rx="5.5" ry="2.4" transform="rotate(-18 312 148)"/>
+  <ellipse cx="502" cy="142" rx="6" ry="2.6" transform="rotate(15 502 142)"/>
+  <ellipse cx="556" cy="92" rx="5.5" ry="2.4" transform="rotate(-26 556 92)"/>
+  <ellipse cx="426" cy="272" rx="6" ry="2.4" transform="rotate(8 426 272)"/>
+</g>
+</svg>
