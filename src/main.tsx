@@ -298,7 +298,7 @@ function App({ saved, warning }: { saved: State; warning: boolean }) {
                 state.design === "primavera" ? "Obelisco, Rosedal y jacarandás"
                 : state.design === "verano" ? "Cataratas del Iguazú · Tierra colorada"
                 : state.design === "otono" ? "Fitz Roy, cóndor y lengas"
-                : state.design === "invierno" ? "Nieve en la cordillera"
+                : state.design === "invierno" ? "Glaciar Perito Moreno y cordillera"
                 : "Entre mates y cantos"
               }</span>
               <img className="criollo-hat" src={state.design === "fileteado" ? "./artesanal/mate.webp" : "./sombrero-criollo.svg"} alt="" />
@@ -579,7 +579,7 @@ function App({ saved, warning }: { saved: State; warning: boolean }) {
                   ["primavera", "Primavera · Buenos Aires en flor", "Obelisco, Rosedal de Palermo y jacarandás"],
                   ["verano", "Verano · Cataratas del Iguazú", "Selva misionera, tucán, arcoíris y tierra colorada"],
                   ["otono", "Otoño · Patagonia", "Cerro Fitz Roy, cóndor andino y bosques de lengas"],
-                  ["invierno", "Invierno · Cordillera", "Picos nevados, azul glaciar y aire patagónico"],
+                  ["invierno", "Invierno · Cordillera", "Glaciar Perito Moreno, nieve y aire patagónico"],
                   ["sakura", "Sakura", "Flores de cerezo, rosa y delicadeza"],
                   ["retro", "Retro · Arcade", "Máquina recreativa, botones y monedas pixeladas"],
                   ["cyberpunk", "Cyberpunk", "Neón, circuitos y contraste"],
